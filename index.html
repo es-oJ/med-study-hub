@@ -288,9 +288,20 @@
       <p>Compiled personal notes, textbook references, and past-exam MCQ recalls for the full academic year. Click any active unit below to launch its interactive study guide.</p>
     </section>
 
+    <div class="tip-box" style="margin-top: 0; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap;">
+      <div>
+        <strong style="color: var(--text);">&#128260; Always Up to Date (No Downloads Needed)</strong><br>
+        Bookmark this link! Whenever new units or recalls are added, just <strong>refresh this page</strong>.
+        <span style="display: block; margin-top: 4px; font-size: 0.8rem;">
+          Not seeing the latest update? Hard refresh: <strong>Cmd + Shift + R</strong> (Mac), <strong>Ctrl + Shift + R</strong> (Windows), or close &amp; reopen the tab on mobile. &middot; <em>Last updated: Nov 28, 2026</em>
+        </span>
+      </div>
+      <button class="theme-btn" onclick="window.location.reload()">&#8635; Refresh Hub</button>
+    </div>
+
     <section class="stats-row">
       <div class="stat-card">
-        <div class="stat-num" id="readyCount">1</div>
+        <div class="stat-num" id="readyCount">3</div>
         <div class="stat-lbl">Units Available</div>
       </div>
       <div class="stat-card">
@@ -298,7 +309,7 @@
         <div class="stat-lbl">Total First-Year Units</div>
       </div>
       <div class="stat-card">
-        <div class="stat-num">1,953+</div>
+        <div class="stat-num">2,493+</div>
         <div class="stat-lbl">Interactive Recall MCQs</div>
       </div>
     </section>
@@ -331,17 +342,17 @@
         <div class="card-footer">Pending upload</div>
       </a>
 
-      <!-- UNIT 3 -->
-      <a class="unit-card coming-soon" href="#" onclick="return handleCardClick(this)">
+      <!-- UNIT 3 (ACTIVE) -->
+      <a class="unit-card" href="units/Unit-3-Dermato-Musculoskeletal-System-Study-Guide.html">
         <div>
           <div class="card-top">
             <span class="unit-num">UNIT 3</span>
-            <span class="status-pill status-soon">COMING SOON</span>
+            <span class="status-pill status-ready">READY</span>
           </div>
           <h2>Dermato-Musculoskeletal System</h2>
-          <p>Integumentary system, axial &amp; appendicular skeleton, joints, muscular system, and clinical correlations.</p>
+          <p>Anatomy (Back, UE, LE, Gait), separate Nelz1B Notes tab (10 topic sub-tabs), Muscle Physiology, Skin Histology, Muscle Biochemistry, &amp; 540 Patagonia/LEBACK MCQs.</p>
         </div>
-        <div class="card-footer">Pending upload</div>
+        <div class="card-footer">Open Study Guide &rarr;</div>
       </a>
 
       <!-- UNIT 4 (ACTIVE) -->
@@ -438,10 +449,6 @@
     </div>
 
     <div id="emptyMsg" class="empty-msg">No units matched your search.</div>
-
-    <div class="tip-box">
-      <strong>How to use offline (from Google Drive):</strong> Download the entire <code>First-Year-Med-Hub</code> folder, unzip it, and open <code>index.html</code> in Chrome, Safari, or Edge. Keep all unit files inside the <code>units/</code> subfolder so links work properly.
-    </div>
   </main>
 
   <script>
